@@ -1,0 +1,64 @@
+/* Task item container */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  transition: transform 0.2s;
+}
+
+/* Hover effect for tasks */
+.todo-item:hover {
+  transform: scale(1.02);
+}
+
+/* Completed tasks */
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Task text (colored words aligned horizontally) */
+.todo-item span {
+  display: flex;       /* keeps words in a row */
+  flex-wrap: wrap;     /* wraps if too long */
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Individual Delete button */
+.delete-btn {
+  background: #ff7f00;
+  border: none;
+  color: white;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.delete-btn:hover {
+  background: #e66a00;
+}
+
+/* Main Delete All button */
+.main-delete {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-weight: bold;
+  background: #ff7f00;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.main-delete:hover {
+  background: #e66a00;
+}

@@ -1,0 +1,32 @@
+.todo-form {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.todo-button {
+  padding: 10px 20px;
+  background: #ff7f00; /* orange button */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.todo-button:hover {
+  background: #e66a00;
+}
+.todo-form {
+    dispaly: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
